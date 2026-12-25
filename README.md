@@ -6,7 +6,7 @@ A small C++ program that simulates embers (firebrands) falling through a 3D doma
 
 ## What it does
 
-- Releases 10 embers from random positions with random initial velocities (fixed seed, so every run is the same)
+- Releases user-defined number of embers from random positions with random initial velocities (fixed seed, so every run is the same)
 - Moves them forward in time under gravity using semi-implicit Euler
 - Marks each ember as flying, landed or out of the domain
 - Saves every position at every time step to `ember.csv`
